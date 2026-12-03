@@ -1,0 +1,15 @@
+{
+	"geode": "5.0.0",
+	"gd": {
+		"android": "2.209"
+	},
+	"version": "v1.0.0",
+	"id": "alright.ton618_bg",
+	"name": "TON 618 Animated BG",
+	"developer": "bald",
+	"resources": {
+		"sprites": [
+			"resources/*.png"
+		]
+	}
+}
